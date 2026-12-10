@@ -3,8 +3,8 @@
   "catalogId": "junts",
   "dataId": "junts",
   "agent": "claude",
-  "baseCommit": "4f7fbd9ab5b675cf5d13114a62c3c9f89d3c8b1f",
-  "reviewed": "2026-11-15",
+  "baseCommit": "0b289616f9b948927b3fe429dd8f74af631f98b7",
+  "reviewed": "2026-12-10",
   "status": "revisado",
   "sources": [
     {
@@ -193,281 +193,398 @@
       "documentVersion": null,
       "sha256": null,
       "notes": "Votación del 27/01/2026: decreto ómnibus (incluía la revalorización de pensiones) rechazado por PP, Vox y Junts."
+    },
+    {
+      "id": "junts-p01",
+      "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+      "publisher": "Junts per Catalunya",
+      "title": "Programa electoral 29N · Eleccions generals 2026",
+      "published": "2026-11",
+      "accessed": "2026-12-10",
+      "election": "Generales de España 2026 (29N)",
+      "year": 2026,
+      "kind": "programa",
+      "origin": "primaria",
+      "hosting": "oficial",
+      "historical": false,
+      "documentVersion": null,
+      "sha256": "2f9649ca2ac8edd0fa403da22def6e54b69f5816919d26f7c43e42032eb5fd42",
+      "notes": "PDF enlazado en el menú de tualcentre.cat, cuyo aviso legal identifica a Junts per Catalunya como titular. 91 páginas en catalán, extraído con pdftotext y leído completo. Localizadores: páginas del PDF."
     }
   ],
   "questions": {
     "1": {
       "status": "documentada",
-      "position": 4,
+      "position": 5,
       "sourceIds": [
-        "junts-s01"
+        "junts-p01"
       ],
-      "locator": "PDF p. 57–58",
-      "evidenceSummary": "Propone revisar y reequilibrar la fiscalidad que grava las rentas del trabajo en el IRPF, que soportan el grueso de la presión fiscal, y deflactar las escalas a la inflación.",
-      "reason": "Apoyo a reducir la carga sobre las rentas del trabajo, formulado como reequilibrio fiscal.",
-      "confidence": "media",
-      "reviewNeeded": true,
-      "reviewNote": "ANTECEDENTE 2023: programa de otra convocatoria; sustituir por el programa de 2026 cuando exista.",
-      "nextAction": null,
-      "replaces": null
-    },
-    "2": {
-      "status": "documentada",
-      "position": 2,
-      "sourceIds": [
-        "junts-s09"
-      ],
-      "locator": "Inferencia editorial",
-      "evidenceSummary": "Inferencia con fuentes: Votó en contra del decreto de prórroga de alquileres con tope del 2 % el 28/04/2026, junto a PP y Vox.",
-      "reason": "Deducción editorial; no es una posición declarada del partido.",
-      "confidence": "media",
-      "reviewNeeded": true,
-      "reviewNote": "INFERENCIA: sustituir por texto del partido cuando exista.",
-      "nextAction": "Buscar texto del partido sobre este tema.",
-      "replaces": null
-    },
-    "3": {
-      "status": "documentada",
-      "position": 2,
-      "sourceIds": [
-        "junts-s05"
-      ],
-      "locator": "Inferencia editorial",
-      "evidenceSummary": "Inferencia con fuentes: Su grupo votó en marzo de 2026 con el PP y Vox la moción para retirar la regularización extraordinaria; no consta una posición suya sobre el arraigo individual.",
-      "reason": "Deducción editorial; no es una posición declarada del partido.",
-      "confidence": "baja",
-      "reviewNeeded": true,
-      "reviewNote": "INFERENCIA: sustituir por texto del partido cuando exista.",
-      "nextAction": "Buscar texto del partido sobre este tema.",
-      "replaces": null
-    },
-    "4": {
-      "status": "documentada",
-      "position": 4,
-      "sourceIds": [
-        "junts-s01"
-      ],
-      "locator": "Inferencia editorial",
-      "evidenceSummary": "Inferencia: defiende un modelo mixto con colaboración público-privada en servicios.",
-      "reason": "Deducción editorial; no es una posición declarada del partido.",
-      "confidence": "baja",
-      "reviewNeeded": true,
-      "reviewNote": "INFERENCIA: sustituir por texto del partido cuando exista.",
-      "nextAction": "Buscar texto del partido sobre este tema.",
-      "replaces": null
-    },
-    "5": {
-      "status": "documentada",
-      "position": 3,
-      "sourceIds": [
-        "junts-s06"
-      ],
-      "locator": "Votación en el Congreso, 12/02/2026",
-      "evidenceSummary": "Impulsó el endurecimiento penal contra la multirreincidencia, pero rechazó ampliar la prisión permanente revisable: endurecimiento concreto sin subida general, posición intermedia.",
-      "reason": "Impulsa un endurecimiento penal concreto contra la multirreincidencia; no apoya el endurecimiento general (rechazó ampliar la prisión permanente).",
-      "confidence": "media",
+      "locator": "PDF p. 68; medida 2.1 (p. 60, medida 4.2)",
+      "evidenceSummary": "Deflactar el IRPF, rebajar los primeros tramos y subir los mínimos personales y familiares; rebaja adicional para menores de 35 años.",
+      "reason": "Apoyo explícito a reducir el IRPF sobre las rentas del trabajo.",
+      "confidence": "alta",
       "reviewNeeded": false,
       "reviewNote": null,
       "nextAction": null,
-      "replaces": null
+      "replaces": {
+        "position": 4,
+        "sourceIds": [
+          "junts-s01"
+        ],
+        "status": "documentada"
+      }
+    },
+    "2": {
+      "status": "documentada",
+      "position": 1,
+      "sourceIds": [
+        "junts-p01"
+      ],
+      "locator": "PDF p. 60; medida 2.2 de Jóvenes (p. 16)",
+      "evidenceSummary": "Derogar los artículos de la Ley 12/2023 que invaden la competencia catalana, empezando por los de contención de precios y zonas tensionadas, porque reducen la oferta; rechazo a los topes de precios.",
+      "reason": "Rechazo explícito a la regulación estatal de precios en zonas tensionadas.",
+      "confidence": "alta",
+      "reviewNeeded": false,
+      "reviewNote": null,
+      "nextAction": null,
+      "replaces": {
+        "position": 2,
+        "sourceIds": [
+          "junts-s09"
+        ],
+        "status": "documentada"
+      }
+    },
+    "3": {
+      "status": "en-revision",
+      "position": 4,
+      "sourceIds": [
+        "junts-p01"
+      ],
+      "locator": "PDF p. 48; medidas 2.2, 2.3 y 4.1",
+      "evidenceSummary": "Oposición a las regularizaciones masivas por decreto; criterios de arraigo más exigentes, con conocimiento del catalán.",
+      "reason": "Presupone que el arraigo sigue existiendo, con requisitos más duros, y rechaza las regularizaciones masivas.",
+      "confidence": "baja",
+      "reviewNeeded": true,
+      "reviewNote": "El programa endurece el arraigo y rechaza las regularizaciones masivas, pero no dice literalmente si deben permitirse regularizaciones por arraigo de personas en situación irregular.",
+      "nextAction": null,
+      "replaces": {
+        "position": 2,
+        "sourceIds": [
+          "junts-s05"
+        ],
+        "status": "documentada"
+      }
+    },
+    "4": {
+      "status": "en-revision",
+      "position": 4,
+      "sourceIds": [
+        "junts-p01"
+      ],
+      "locator": "PDF pp. 50–51; Salud, introducción y medida 3.3",
+      "evidenceSummary": "Defiende el modelo sanitario catalán, con una red de proveedores diversa, garantía pública y colaboración público-social.",
+      "reason": "Respalda el modelo mixto existente.",
+      "confidence": "baja",
+      "reviewNeeded": true,
+      "reviewNote": "El programa defiende mantener el modelo mixto catalán, pero no propone ampliar la colaboración con centros privados financiada con fondos públicos.",
+      "nextAction": null,
+      "replaces": {
+        "position": 4,
+        "sourceIds": [
+          "junts-s01"
+        ],
+        "status": "documentada"
+      }
+    },
+    "5": {
+      "status": "en-revision",
+      "position": 3,
+      "sourceIds": [
+        "junts-p01"
+      ],
+      "locator": "PDF p. 15; medidas 6.1 y 6.5 (p. 57, medida 1.5)",
+      "evidenceSummary": "Aplicar la ley contra la multirreincidencia y endurecer las penas por estafas a personas mayores; derogar la prisión permanente revisable.",
+      "reason": "Endurece delitos concretos y a la vez deroga la pena más grave.",
+      "confidence": "baja",
+      "reviewNeeded": true,
+      "reviewNote": "Propuestas de signo contrario: no hay una posición general sobre endurecer las penas de prisión, así que no puntúa.",
+      "nextAction": null,
+      "replaces": {
+        "position": 3,
+        "sourceIds": [
+          "junts-s06"
+        ],
+        "status": "documentada"
+      }
     },
     "6": {
       "status": "documentada",
       "position": 4,
       "sourceIds": [
-        "junts-s01"
+        "junts-p01"
       ],
-      "locator": "PDF p. 114",
-      "evidenceSummary": "Reconoce la red concertada y pide derogar la LODE para adaptar el modelo de conciertos educativos; pide más presupuesto para la escuela pública.",
-      "reason": "Acepta y quiere actualizar los conciertos; no propone mantener la financiación «donde exista demanda» con esas palabras.",
-      "confidence": "media",
-      "reviewNeeded": true,
-      "reviewNote": "ANTECEDENTE 2023: programa de otra convocatoria; sustituir por el programa de 2026 cuando exista.",
+      "locator": "PDF p. 54; medida 1.2 (p. 53)",
+      "evidenceSummary": "El Servei d’Educació incluye centros públicos y concertados, ambos con los mismos recursos; actualizar los módulos del concierto a los costes reales.",
+      "reason": "Apoyo claro a mantener y mejorar la financiación concertada; no la condiciona expresamente a que exista demanda.",
+      "confidence": "alta",
+      "reviewNeeded": false,
+      "reviewNote": null,
       "nextAction": null,
-      "replaces": null
+      "replaces": {
+        "position": 4,
+        "sourceIds": [
+          "junts-s01"
+        ],
+        "status": "documentada"
+      }
     },
     "7": {
       "status": "documentada",
       "position": 5,
       "sourceIds": [
-        "junts-s01"
+        "junts-p01"
       ],
-      "locator": "PDF p. 57; 72; 119",
-      "evidenceSummary": "Reclama «un Estado con plenas competencias» y el traspaso a la Generalitat de competencias (mutualidades laborales, régimen local, prevención de riesgos, acogida de refugiados).",
-      "reason": "Apoyo claro a transferir más competencias; el partido defiende además la autodeterminación.",
+      "locator": "PDF p. 68; medida 1.1 (p. 48, medida 1.1; p. 72, medida 1.1)",
+      "evidenceSummary": "Concierto económico, delegación de competencias de inmigración y traspaso íntegro de Rodalies, entre otros traspasos.",
+      "reason": "Apoyo explícito y transversal a transferir más competencias (formulado para Cataluña).",
       "confidence": "alta",
-      "reviewNeeded": true,
-      "reviewNote": "ANTECEDENTE 2023: programa de otra convocatoria; sustituir por el programa de 2026 cuando exista. El catálogo actual cita además una noticia de Europa Press (06/11/2026) sobre condiciones de negociación de Nogueras que no he podido leer porque el sitio bloquea mis herramientas.",
+      "reviewNeeded": false,
+      "reviewNote": null,
       "nextAction": null,
-      "replaces": null
+      "replaces": {
+        "position": 5,
+        "sourceIds": [
+          "junts-s01"
+        ],
+        "status": "documentada"
+      }
     },
     "8": {
       "status": "documentada",
       "position": 2,
       "sourceIds": [
-        "junts-s02"
+        "junts-p01"
       ],
-      "locator": "BOCG A-58-2; enmienda de devolución, último párrafo",
-      "evidenceSummary": "Rechaza una imposición rígida de la reducción de jornada y propone otra reforma gradual, flexible y negociada.",
-      "reason": "Oposición con matices.",
+      "locator": "PDF p. 88; anexo de iniciativas de la legislatura (p. 70, medida 5.5)",
+      "evidenceSummary": "Reivindica su oposición a la imposición de la jornada de 37,5 horas; propone ampliar el límite de horas extraordinarias voluntarias.",
+      "reason": "Oposición a imponer por ley la reducción de jornada; el texto aparece como balance de la legislatura, no como medida nueva.",
       "confidence": "media",
       "reviewNeeded": false,
       "reviewNote": null,
       "nextAction": null,
-      "replaces": null
+      "replaces": {
+        "position": 2,
+        "sourceIds": [
+          "junts-s02"
+        ],
+        "status": "documentada"
+      }
     },
     "9": {
       "status": "documentada",
       "position": 4,
       "sourceIds": [
-        "junts-s01"
+        "junts-p01"
       ],
-      "locator": "PDF p. 88; subasta eléctrica",
-      "evidenceSummary": "Sacar la nuclear y la gran hidráulica de la subasta eléctrica y cerrar contratos a largo plazo.",
-      "reason": "Apoyo con matices: mantiene la nuclear fuera del mercado marginal; no formula una defensa expresa.",
-      "confidence": "baja",
+      "locator": "PDF p. 78; medida 5.1 (p. 76)",
+      "evidenceSummary": "Revisar el calendario de cierre de las nucleares catalanas para garantizar el suministro si las renovables no bastan.",
+      "reason": "Apoyo condicionado a mantener la nuclear en el sistema.",
+      "confidence": "alta",
       "reviewNeeded": false,
       "reviewNote": null,
       "nextAction": null,
-      "replaces": null
+      "replaces": {
+        "position": 4,
+        "sourceIds": [
+          "junts-s01"
+        ],
+        "status": "documentada"
+      }
     },
     "10": {
       "status": "documentada",
-      "position": 4,
+      "position": 5,
       "sourceIds": [
-        "junts-s10",
-        "junts-s11"
+        "junts-p01"
       ],
-      "locator": "Inferencia editorial",
-      "evidenceSummary": "Inferencia con fuentes: Votó a favor del decreto de revalorización de pensiones de febrero de 2025 y en contra del ómnibus de enero de 2026 (que lo incluía) por motivos de negociación; no consta su postura sobre el IPC.",
-      "reason": "Deducción editorial; no es una posición declarada del partido.",
-      "confidence": "baja",
-      "reviewNeeded": true,
-      "reviewNote": "INFERENCIA: sustituir por texto del partido cuando exista.",
-      "nextAction": "Buscar texto del partido sobre este tema.",
-      "replaces": null
+      "locator": "PDF p. 57; medida 5.1 (p. 56)",
+      "evidenceSummary": "Garantizar por ley el poder adquisitivo revisando cada año las pensiones según el IPC catalán.",
+      "reason": "Apoyo explícito a la actualización anual con el IPC (propone usar el catalán).",
+      "confidence": "alta",
+      "reviewNeeded": false,
+      "reviewNote": null,
+      "nextAction": null,
+      "replaces": {
+        "position": 4,
+        "sourceIds": [
+          "junts-s10",
+          "junts-s11"
+        ],
+        "status": "documentada"
+      }
     },
     "11": {
       "status": "documentada",
-      "position": 4,
+      "position": 5,
       "sourceIds": [
-        "junts-s01"
+        "junts-p01"
       ],
-      "locator": "PDF p. 111; apartado xii Igualtat, reforma de la legislación procesal",
-      "evidenceSummary": "Declara prioritaria la sensibilización, atención y prevención de la violencia machista y considera insuficiente el Pacto de Estado.",
-      "reason": "Apoyo a reforzar la actuación específica contra la violencia machista; no habla de mantener la ley integral.",
-      "confidence": "media",
-      "reviewNeeded": true,
-      "reviewNote": "ANTECEDENTE 2023: programa de otra convocatoria; sustituir por el programa de 2026 cuando exista.",
+      "locator": "PDF pp. 32–34; medidas 2.1–2.3, 4.1 y 5.1",
+      "evidenceSummary": "Defiende el modelo de la ley catalana 5/2008 de violencias machistas y propone reforzar la legislación penal y procesal.",
+      "reason": "Apoyo explícito a mantener y reforzar legislación específica.",
+      "confidence": "alta",
+      "reviewNeeded": false,
+      "reviewNote": null,
       "nextAction": null,
-      "replaces": null
+      "replaces": {
+        "position": 4,
+        "sourceIds": [
+          "junts-s01"
+        ],
+        "status": "documentada"
+      }
     },
     "12": {
       "status": "documentada",
       "position": 5,
       "sourceIds": [
-        "junts-s01"
+        "junts-p01"
       ],
-      "locator": "PDF p. 28",
-      "evidenceSummary": "Defiende una Europa de los pueblos y de los ciudadanos «que avanci en el model federal» con integración democrática creciente.",
-      "reason": "Apoyo claro a mayor integración política europea.",
+      "locator": "PDF p. 26; Política internacional (p. 27, medida 2.4)",
+      "evidenceSummary": "Defiende una Unión Europea más integrada, reforzar el Parlamento Europeo y ampliar la mayoría cualificada.",
+      "reason": "Apoyo explícito a una mayor integración política.",
       "confidence": "alta",
-      "reviewNeeded": true,
-      "reviewNote": "ANTECEDENTE 2023: programa de otra convocatoria; sustituir por el programa de 2026 cuando exista.",
+      "reviewNeeded": false,
+      "reviewNote": null,
       "nextAction": null,
-      "replaces": null
+      "replaces": {
+        "position": 5,
+        "sourceIds": [
+          "junts-s01"
+        ],
+        "status": "documentada"
+      }
     },
     "13": {
-      "status": "documentada",
+      "status": "en-revision",
       "position": 4,
       "sourceIds": [
-        "junts-s03",
-        "junts-s04"
+        "junts-p01"
       ],
-      "locator": "Inferencia editorial",
-      "evidenceSummary": "Inferencia con fuentes: Su portavoz acepta aumentar el gasto europeo en defensa si la inversión se queda en Europa y Cataluña y pasa por el Congreso, y su grupo se abstuvo en marzo de 2025 ante la moción del PP para subirlo.",
-      "reason": "Deducción editorial; no es una posición declarada del partido.",
+      "locator": "PDF p. 28; medida 3.2 (p. 24, medida 5.4)",
+      "evidenceSummary": "Defensa europea más integrada, con capacidades y financiación; retorno industrial para Cataluña de la inversión en defensa.",
+      "reason": "Favorable a reforzar capacidades de defensa europeas.",
       "confidence": "baja",
       "reviewNeeded": true,
-      "reviewNote": "INFERENCIA: sustituir por texto del partido cuando exista.",
-      "nextAction": "Buscar texto del partido sobre este tema.",
-      "replaces": null
+      "reviewNote": "Pide capacidades y financiación para la defensa europea, pero no propone literalmente aumentar el gasto público en defensa.",
+      "nextAction": null,
+      "replaces": {
+        "position": 4,
+        "sourceIds": [
+          "junts-s03",
+          "junts-s04"
+        ],
+        "status": "documentada"
+      }
     },
     "14": {
-      "status": "documentada",
-      "position": 3,
-      "sourceIds": [
-        "junts-s01"
-      ],
-      "locator": "Inferencia editorial",
-      "evidenceSummary": "Inferencia: su perfil de independentismo catalán de centroderecha y sus posiciones documentadas en temas afines.",
-      "reason": "Deducción editorial; no es una posición declarada del partido.",
+      "status": "sin-evidencia",
+      "position": null,
+      "sourceIds": [],
+      "locator": null,
+      "evidenceSummary": "El programa de 2026 no contiene una medida que responda a esta afirmación.",
+      "reason": "Sin texto en el programa. La web conserva la inferencia editorial anterior, identificada como tal.",
       "confidence": "baja",
       "reviewNeeded": true,
-      "reviewNote": "INFERENCIA: sustituir por texto del partido cuando exista.",
+      "reviewNote": "No convertir en neutral: la ausencia de texto no es una posición.",
       "nextAction": "Buscar texto del partido sobre este tema.",
-      "replaces": null
+      "replaces": {
+        "position": 3,
+        "sourceIds": [
+          "junts-s01"
+        ],
+        "status": "documentada"
+      }
     },
     "15": {
-      "status": "documentada",
-      "position": 4,
-      "sourceIds": [
-        "junts-s07",
-        "junts-s08"
-      ],
-      "locator": "Inferencia editorial",
-      "evidenceSummary": "Inferencia con fuentes: El 30/04/2026 no apoyó las enmiendas de PP y Vox contra la reforma constitucional que blinda el aborto y permitió que siguiera su tramitación; no consta su voto final.",
-      "reason": "Deducción editorial; no es una posición declarada del partido.",
-      "confidence": "media",
+      "status": "sin-evidencia",
+      "position": null,
+      "sourceIds": [],
+      "locator": null,
+      "evidenceSummary": "El programa de 2026 no contiene una medida que responda a esta afirmación.",
+      "reason": "Sin texto en el programa. La web conserva la inferencia editorial anterior, identificada como tal.",
+      "confidence": "baja",
       "reviewNeeded": true,
-      "reviewNote": "INFERENCIA: sustituir por texto del partido cuando exista.",
+      "reviewNote": "No convertir en neutral: la ausencia de texto no es una posición.",
       "nextAction": "Buscar texto del partido sobre este tema.",
-      "replaces": null
+      "replaces": {
+        "position": 4,
+        "sourceIds": [
+          "junts-s07",
+          "junts-s08"
+        ],
+        "status": "documentada"
+      }
     },
     "16": {
-      "status": "documentada",
-      "position": 3,
-      "sourceIds": [
-        "junts-s01"
-      ],
-      "locator": "Inferencia editorial",
-      "evidenceSummary": "Inferencia: su perfil de independentismo catalán de centroderecha y sus posiciones documentadas en temas afines.",
-      "reason": "Deducción editorial; no es una posición declarada del partido.",
+      "status": "sin-evidencia",
+      "position": null,
+      "sourceIds": [],
+      "locator": null,
+      "evidenceSummary": "El programa de 2026 no contiene una medida que responda a esta afirmación.",
+      "reason": "Sin texto en el programa. La web conserva la inferencia editorial anterior, identificada como tal.",
       "confidence": "baja",
       "reviewNeeded": true,
-      "reviewNote": "INFERENCIA: sustituir por texto del partido cuando exista.",
+      "reviewNote": "No convertir en neutral: la ausencia de texto no es una posición.",
       "nextAction": "Buscar texto del partido sobre este tema.",
-      "replaces": null
+      "replaces": {
+        "position": 3,
+        "sourceIds": [
+          "junts-s01"
+        ],
+        "status": "documentada"
+      }
     },
     "17": {
-      "status": "documentada",
-      "position": 3,
-      "sourceIds": [
-        "junts-s01"
-      ],
-      "locator": "Inferencia editorial",
-      "evidenceSummary": "Inferencia con fuentes: Sin texto propio sobre el tema; las estimaciones externas y editoriales divergen entre restringir y igualar el acceso a ayudas, por lo que se fija una posición intermedia de baja confianza.",
-      "reason": "Deducción editorial; no es una posición declarada del partido.",
+      "status": "sin-evidencia",
+      "position": null,
+      "sourceIds": [],
+      "locator": null,
+      "evidenceSummary": "El programa de 2026 no contiene una medida que responda a esta afirmación.",
+      "reason": "Sin texto en el programa. La web conserva la inferencia editorial anterior, identificada como tal.",
       "confidence": "baja",
       "reviewNeeded": true,
-      "reviewNote": "INFERENCIA: sustituir por texto del partido cuando exista.",
+      "reviewNote": "No convertir en neutral: la ausencia de texto no es una posición.",
       "nextAction": "Buscar texto del partido sobre este tema.",
-      "replaces": null
+      "replaces": {
+        "position": 3,
+        "sourceIds": [
+          "junts-s01"
+        ],
+        "status": "documentada"
+      }
     },
     "18": {
       "status": "documentada",
-      "position": 4,
+      "position": 5,
       "sourceIds": [
-        "junts-s01"
+        "junts-p01"
       ],
-      "locator": "PDF p. 84; apartado 6 Defensa de la micro, petita i mitjana empresa, trámites y declaración responsable",
-      "evidenceSummary": "En el apartado de defensa de la micro, pequeña y mediana empresa: «simplificar y agilizar los procedimientos y los trámites administrativos».",
-      "reason": "Rebaja dirigida a pymes y autónomos (declaración responsable).",
-      "confidence": "media",
-      "reviewNeeded": true,
-      "reviewNote": "Ajustada tras la auditoría independiente del 16/11/2026.",
+      "locator": "PDF pp. 29–30; objetivo 1, medidas 1.1–1.4 (p. 69, medida 3.10)",
+      "evidenceSummary": "Simplificación administrativa radical: principio de «una sola vez», silencio positivo, declaración responsable y menos trámites para autónomos y pymes.",
+      "reason": "Apoyo explícito a reducir las obligaciones administrativas.",
+      "confidence": "alta",
+      "reviewNeeded": false,
+      "reviewNote": null,
       "nextAction": null,
-      "replaces": null
+      "replaces": {
+        "position": 4,
+        "sourceIds": [
+          "junts-s01"
+        ],
+        "status": "documentada"
+      }
     }
   },
   "searchLog": [

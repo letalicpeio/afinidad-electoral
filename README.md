@@ -112,3 +112,5 @@ El reparto de trabajo para mejorar las 209 inferencias que aún no tienen fuente
 Comuns–Front Ampli 0.5.52 (17/11/2026): programa oficial del 29N localizado en comuns.cat (PDF, SHA-256 8bec7514…) y leído completo. 13 posiciones documentadas; preguntas 6, 17 y 18 en revisión fuera del cálculo; 5 y 16 siguen con inferencia editorial. Se retiran los antecedentes de 2023.
 
 EH Bildu 0.5.53 (18/11/2026): programa oficial del 29N localizado en posibleegin.ehbildu.eus (PDF en euskera, SHA-256 69bce4b5…) y leído completo. 11 posiciones documentadas (2, 3, 4, 7, 8, 9, 10, 11, 13, 15, 17); el resto conserva inferencias editoriales previas y la pregunta 18 una declaración de 2026. Se retiran los antecedentes de 2023 y 2025.
+
+Junts 0.5.60 (10/12/2026): programa oficial del 29N localizado en tualcentre.cat (PDF en catalán, SHA-256 2f9649ca…) y leído completo. 10 posiciones documentadas (1, 2, 6, 7, 8, 9, 10, 11, 12, 18); preguntas 3, 4, 5 y 13 en revisión fuera del cálculo; 14 a 17 sin texto en el programa, conservan la inferencia editorial previa. Se retiran los antecedentes y la prensa.

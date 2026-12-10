@@ -1,5 +1,5 @@
 {
-  "version": "0.5.59",
+  "version": "0.5.60",
   "date": "2026-11-18",
   "election": "Congreso · 29 de noviembre de 2026",
   "questions": [
@@ -3892,170 +3892,129 @@
       "match": "JUNTS PER CATALUNYA",
       "positions": {
         "1": {
-          "value": 4,
-          "source": "https://img.beteve.cat/wp-content/uploads/2023/07/programa-junts-per-catalunya-eleccions-generals-2023.pdf",
-          "locator": "Histórico 2023 · PDF pp. 57–58 · Política fiscal",
-          "reason": "Propone moderar los impuestos al trabajo y aliviar la presión sobre rentas medias; lo vincula a una reforma fiscal redistributiva.",
-          "historical": true,
-          "sourceYear": 2023,
-          "sourceNote": "ANTECEDENTE DE 2023: se utiliza provisionalmente en el cálculo; no acredita un compromiso de 2026. Se sustituirá por evidencia actual cuando esté disponible. Programa de generales de 2023 de Junts, Demòcrates y Més Esquerres; se usa como antecedente de la candidatura encabezada por Junts, sin atribuirlo a otras formaciones. Copia documental alojada por Betevé.",
-          "reviewed": "2026-11-14",
-          "coding": "Interpretación editorial provisional de un programa histórico"
+          "value": 5,
+          "source": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+          "locator": "PDF p. 68; medida 2.1 (p. 60, medida 4.2)",
+          "reason": "Apoyo explícito a reducir el IRPF sobre las rentas del trabajo. Deflactar el IRPF, rebajar los primeros tramos y subir los mínimos personales y familiares; rebaja adicional para menores de 35 años.",
+          "reviewed": "2026-12-10",
+          "coding": "Interpretación editorial provisional",
+          "sourceNote": "Programa oficial de Junts per Catalunya para el 29N (PDF en catalán en tualcentre.cat, web de campaña cuyo aviso legal identifica a Junts como titular; la lectura y la paráfrasis son nuestras)."
         },
         "2": {
-          "value": 2,
-          "source": "https://img.beteve.cat/wp-content/uploads/2023/07/programa-junts-per-catalunya-eleccions-generals-2023.pdf",
-          "locator": "Inferencia editorial (sin texto del partido sobre este tema)",
-          "reason": "Votó en contra del decreto de prórroga de alquileres con tope del 2 % el 28/04/2026, junto a PP y Vox.",
-          "inferred": true,
-          "sourceNote": "INFERENCIA EDITORIAL: el partido no trata este tema en sus textos programáticos; se deduce de lo siguiente: votó en contra del decreto de prórroga de alquileres con tope del 2 % el 28/04/2026, junto a PP y Vox. Uso provisional, confianza media: no es una declaración suya sobre esta medida.",
-          "reviewed": "2026-11-16",
-          "coding": "Inferencia editorial",
-          "basisLinks": [
-            {
-              "url": "https://orain.eus/es/politica/2026/04/28/el-congreso-deroga-la-prorroga-los-alquileres-la-mayoria-suman-pp-vox-junts/",
-              "label": "Votación del 28/04/2026"
-            }
-          ]
+          "value": 1,
+          "source": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+          "locator": "PDF p. 60; medida 2.2 de Jóvenes (p. 16)",
+          "reason": "Rechazo explícito a la regulación estatal de precios en zonas tensionadas. Derogar los artículos de la Ley 12/2023 que invaden la competencia catalana, empezando por los de contención de precios y zonas tensionadas, porque reducen la oferta; rechazo a los topes de precios.",
+          "reviewed": "2026-12-10",
+          "coding": "Interpretación editorial provisional",
+          "sourceNote": "Programa oficial de Junts per Catalunya para el 29N (PDF en catalán en tualcentre.cat, web de campaña cuyo aviso legal identifica a Junts como titular; la lectura y la paráfrasis son nuestras)."
         },
         "3": {
-          "value": 2,
-          "source": "https://img.beteve.cat/wp-content/uploads/2023/07/programa-junts-per-catalunya-eleccions-generals-2023.pdf",
-          "locator": "Inferencia editorial (sin texto del partido sobre este tema)",
-          "reason": "Su grupo votó en marzo de 2026 con el PP y Vox la moción para retirar la regularización extraordinaria; no consta una posición suya sobre el arraigo individual.",
-          "inferred": true,
-          "sourceNote": "INFERENCIA EDITORIAL: el partido no trata este tema en sus textos programáticos; se deduce de lo siguiente: su grupo votó en marzo de 2026 con el PP y Vox la moción para retirar la regularización extraordinaria; no consta una posición suya sobre el arraigo individual. Uso provisional, confianza baja: no es una declaración suya sobre esta medida.",
-          "reviewed": "2026-11-16",
-          "coding": "Inferencia editorial",
-          "basisLinks": [
-            {
-              "url": "https://www.telecinco.es/noticias/espana/20261103/elecciones-generales-2026-propuestas-partidos-inmigracion_18_020555622.html",
-              "label": "Telecinco, 03/11/2026"
-            }
-          ]
+          "value": 4,
+          "source": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+          "locator": "PDF p. 48; medidas 2.2, 2.3 y 4.1",
+          "reason": "Presupone que el arraigo sigue existiendo, con requisitos más duros, y rechaza las regularizaciones masivas. Oposición a las regularizaciones masivas por decreto; criterios de arraigo más exigentes, con conocimiento del catalán.",
+          "reviewed": "2026-12-10",
+          "coding": "Interpretación editorial provisional",
+          "sourceNote": "Programa oficial de Junts per Catalunya para el 29N (PDF en catalán en tualcentre.cat, web de campaña cuyo aviso legal identifica a Junts como titular; la lectura y la paráfrasis son nuestras).",
+          "scoreable": false,
+          "reviewNote": "El programa endurece el arraigo y rechaza las regularizaciones masivas, pero no dice literalmente si deben permitirse regularizaciones por arraigo de personas en situación irregular."
         },
         "4": {
           "value": 4,
-          "source": "https://img.beteve.cat/wp-content/uploads/2023/07/programa-junts-per-catalunya-eleccions-generals-2023.pdf",
-          "locator": "Inferencia editorial (sin texto del partido sobre este tema)",
-          "reason": "Defiende un modelo mixto con colaboración público-privada en servicios.",
-          "inferred": true,
-          "sourceNote": "INFERENCIA EDITORIAL: el partido no trata este tema en los documentos revisados; se deduce porque defiende un modelo mixto con colaboración público-privada en servicios. Uso provisional, confianza baja: no es una declaración del partido.",
-          "reviewed": "2026-11-15",
-          "coding": "Inferencia editorial"
+          "source": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+          "locator": "PDF pp. 50–51; Salud, introducción y medida 3.3",
+          "reason": "Respalda el modelo mixto existente. Defiende el modelo sanitario catalán, con una red de proveedores diversa, garantía pública y colaboración público-social.",
+          "reviewed": "2026-12-10",
+          "coding": "Interpretación editorial provisional",
+          "sourceNote": "Programa oficial de Junts per Catalunya para el 29N (PDF en catalán en tualcentre.cat, web de campaña cuyo aviso legal identifica a Junts como titular; la lectura y la paráfrasis son nuestras).",
+          "scoreable": false,
+          "reviewNote": "El programa defiende mantener el modelo mixto catalán, pero no propone ampliar la colaboración con centros privados financiada con fondos públicos."
         },
         "5": {
           "value": 3,
-          "source": "https://confilegal.com/20260213-el-congreso-aprueba-endurecer-la-multirreincidencia-con-una-mayoria-de-302-votos-de-346-el-874/",
-          "locator": "Votación en el Congreso, 12/02/2026",
-          "reason": "Impulsó el endurecimiento penal contra la multirreincidencia, pero rechazó ampliar la prisión permanente revisable: endurecimiento concreto sin subida general, posición intermedia.",
-          "sourceNote": "Fuente secundaria: Confilegal. Reforma de la multirreincidencia promovida por Junts; endurece el Código Penal para reincidentes.",
-          "reviewed": "2026-11-18",
-          "coding": "Interpretación editorial provisional"
+          "source": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+          "locator": "PDF p. 15; medidas 6.1 y 6.5 (p. 57, medida 1.5)",
+          "reason": "Endurece delitos concretos y a la vez deroga la pena más grave. Aplicar la ley contra la multirreincidencia y endurecer las penas por estafas a personas mayores; derogar la prisión permanente revisable.",
+          "reviewed": "2026-12-10",
+          "coding": "Interpretación editorial provisional",
+          "sourceNote": "Programa oficial de Junts per Catalunya para el 29N (PDF en catalán en tualcentre.cat, web de campaña cuyo aviso legal identifica a Junts como titular; la lectura y la paráfrasis son nuestras).",
+          "scoreable": false,
+          "reviewNote": "Propuestas de signo contrario: no hay una posición general sobre endurecer las penas de prisión, así que no puntúa."
         },
         "6": {
           "value": 4,
-          "source": "https://img.beteve.cat/wp-content/uploads/2023/07/programa-junts-per-catalunya-eleccions-generals-2023.pdf",
-          "locator": "Histórico 2023 · PDF p. 114",
-          "reason": "Acepta y quiere actualizar los conciertos; no propone mantener la financiación «donde exista demanda» con esas palabras.",
-          "historical": true,
-          "sourceYear": 2023,
-          "sourceNote": "ANTECEDENTE DE 2023: se utiliza provisionalmente en el cálculo; no acredita un compromiso de 2026. Se sustituirá por evidencia actual cuando esté disponible. Programa íntegro de 148 páginas en catalán, con la portada «Programa electoral. Per Catalunya. Ja n’hi ha prou». Es un antecedente de otra convocatoria y de una coalición con otros dos partidos; el alojamiento (Betevé) no es oficial. Páginas del PDF.",
-          "reviewed": "2026-11-15",
-          "coding": "Interpretación editorial provisional de un programa histórico"
+          "source": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+          "locator": "PDF p. 54; medida 1.2 (p. 53)",
+          "reason": "Apoyo claro a mantener y mejorar la financiación concertada; no la condiciona expresamente a que exista demanda. El Servei d’Educació incluye centros públicos y concertados, ambos con los mismos recursos; actualizar los módulos del concierto a los costes reales.",
+          "reviewed": "2026-12-10",
+          "coding": "Interpretación editorial provisional",
+          "sourceNote": "Programa oficial de Junts per Catalunya para el 29N (PDF en catalán en tualcentre.cat, web de campaña cuyo aviso legal identifica a Junts como titular; la lectura y la paráfrasis son nuestras)."
         },
         "7": {
           "value": 5,
-          "source": "https://www.europapress.es/catalunya/noticia-nogueras-junts-abre-hablar-psoe-29n-si-catalunya-centro-20261106111810.html",
-          "locator": "Europa Press · 06/11/2026 · condiciones de negociación",
-          "reason": "La candidata reclama delegar competencias de inmigración y gestionar los impuestos desde Catalunya.",
-          "sourceNote": "Fuente secundaria. Declaraciones de precampaña recogidas por Europa Press.",
-          "reviewed": "2026-11-14",
-          "coding": "Interpretación editorial provisional"
+          "source": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+          "locator": "PDF p. 68; medida 1.1 (p. 48, medida 1.1; p. 72, medida 1.1)",
+          "reason": "Apoyo explícito y transversal a transferir más competencias (formulado para Cataluña). Concierto económico, delegación de competencias de inmigración y traspaso íntegro de Rodalies, entre otros traspasos.",
+          "reviewed": "2026-12-10",
+          "coding": "Interpretación editorial provisional",
+          "sourceNote": "Programa oficial de Junts per Catalunya para el 29N (PDF en catalán en tualcentre.cat, web de campaña cuyo aviso legal identifica a Junts como titular; la lectura y la paráfrasis son nuestras)."
         },
         "8": {
           "value": 2,
-          "source": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-58-2.PDF",
-          "locator": "Histórico 2025 · BOCG A-58-2; enmienda de devolución, último párrafo",
-          "reason": "Oposición con matices.",
-          "historical": true,
-          "sourceYear": 2025,
-          "sourceNote": "ANTECEDENTE DE 2025: se utiliza provisionalmente en el cálculo; no acredita un compromiso de 2026. Se sustituirá por evidencia actual cuando esté disponible. Enmienda de Junts localizada por la auditoría de GPT.",
-          "reviewed": "2026-11-15",
-          "coding": "Interpretación editorial provisional de un programa histórico"
+          "source": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+          "locator": "PDF p. 88; anexo de iniciativas de la legislatura (p. 70, medida 5.5)",
+          "reason": "Oposición a imponer por ley la reducción de jornada; el texto aparece como balance de la legislatura, no como medida nueva. Reivindica su oposición a la imposición de la jornada de 37,5 horas; propone ampliar el límite de horas extraordinarias voluntarias.",
+          "reviewed": "2026-12-10",
+          "coding": "Interpretación editorial provisional",
+          "sourceNote": "Programa oficial de Junts per Catalunya para el 29N (PDF en catalán en tualcentre.cat, web de campaña cuyo aviso legal identifica a Junts como titular; la lectura y la paráfrasis son nuestras)."
         },
         "9": {
           "value": 4,
-          "source": "https://img.beteve.cat/wp-content/uploads/2023/07/programa-junts-per-catalunya-eleccions-generals-2023.pdf",
-          "locator": "Histórico 2023 · PDF p. 88; subasta eléctrica",
-          "reason": "Apoyo con matices: mantiene la nuclear fuera del mercado marginal; no formula una defensa expresa.",
-          "historical": true,
-          "sourceYear": 2023,
-          "sourceNote": "ANTECEDENTE DE 2023: se utiliza provisionalmente en el cálculo; no acredita un compromiso de 2026. Se sustituirá por evidencia actual cuando esté disponible. Programa de Junts, Demòcrates y Més Esquerres de 2023.",
-          "reviewed": "2026-11-15",
-          "coding": "Interpretación editorial provisional de un programa histórico"
+          "source": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+          "locator": "PDF p. 78; medida 5.1 (p. 76)",
+          "reason": "Apoyo condicionado a mantener la nuclear en el sistema. Revisar el calendario de cierre de las nucleares catalanas para garantizar el suministro si las renovables no bastan.",
+          "reviewed": "2026-12-10",
+          "coding": "Interpretación editorial provisional",
+          "sourceNote": "Programa oficial de Junts per Catalunya para el 29N (PDF en catalán en tualcentre.cat, web de campaña cuyo aviso legal identifica a Junts como titular; la lectura y la paráfrasis son nuestras)."
         },
         "10": {
-          "value": 4,
-          "source": "https://img.beteve.cat/wp-content/uploads/2023/07/programa-junts-per-catalunya-eleccions-generals-2023.pdf",
-          "locator": "Inferencia editorial (sin texto del partido sobre este tema)",
-          "reason": "Votó a favor del decreto de revalorización de pensiones de febrero de 2025 y en contra del ómnibus de enero de 2026 (que lo incluía) por motivos de negociación; no consta su postura sobre el IPC.",
-          "inferred": true,
-          "sourceNote": "INFERENCIA EDITORIAL: el partido no trata este tema en sus textos programáticos; se deduce de lo siguiente: votó a favor del decreto de revalorización de pensiones de febrero de 2025 y en contra del ómnibus de enero de 2026 (que lo incluía) por motivos de negociación; no consta su postura sobre el IPC. Uso provisional, confianza baja: no es una declaración suya sobre esta medida.",
-          "reviewed": "2026-11-16",
-          "coding": "Inferencia editorial",
-          "basisLinks": [
-            {
-              "url": "https://www.articulo14.es/politica/el-congreso-convalida-el-segundo-decreto-ley-de-la-revalorizacion-de-las-pensiones-y-ayudas-al-transporte-20250212.html",
-              "label": "Votación del 12/02/2025"
-            },
-            {
-              "url": "https://www.elindependiente.com/espana/2026/01/27/junts-echa-abajo-el-decreto-omnibus-y-acusa-a-sanchez-y-a-illa-de-incompetencia/",
-              "label": "Votación del 27/01/2026"
-            }
-          ]
+          "value": 5,
+          "source": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+          "locator": "PDF p. 57; medida 5.1 (p. 56)",
+          "reason": "Apoyo explícito a la actualización anual con el IPC (propone usar el catalán). Garantizar por ley el poder adquisitivo revisando cada año las pensiones según el IPC catalán.",
+          "reviewed": "2026-12-10",
+          "coding": "Interpretación editorial provisional",
+          "sourceNote": "Programa oficial de Junts per Catalunya para el 29N (PDF en catalán en tualcentre.cat, web de campaña cuyo aviso legal identifica a Junts como titular; la lectura y la paráfrasis son nuestras)."
         },
         "11": {
-          "value": 4,
-          "source": "https://img.beteve.cat/wp-content/uploads/2023/07/programa-junts-per-catalunya-eleccions-generals-2023.pdf",
-          "locator": "Histórico 2023 · PDF p. 111; apartado xii Igualtat, reforma de la legislación procesal",
-          "reason": "Apoyo a reforzar la actuación específica contra la violencia machista; no habla de mantener la ley integral.",
-          "historical": true,
-          "sourceYear": 2023,
-          "sourceNote": "ANTECEDENTE DE 2023: se utiliza provisionalmente en el cálculo; no acredita un compromiso de 2026. Se sustituirá por evidencia actual cuando esté disponible. Programa íntegro de 148 páginas en catalán, con la portada «Programa electoral. Per Catalunya. Ja n’hi ha prou». Es un antecedente de otra convocatoria y de una coalición con otros dos partidos; el alojamiento (Betevé) no es oficial. Páginas del PDF.",
-          "reviewed": "2026-11-15",
-          "coding": "Interpretación editorial provisional de un programa histórico"
+          "value": 5,
+          "source": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+          "locator": "PDF pp. 32–34; medidas 2.1–2.3, 4.1 y 5.1",
+          "reason": "Apoyo explícito a mantener y reforzar legislación específica. Defiende el modelo de la ley catalana 5/2008 de violencias machistas y propone reforzar la legislación penal y procesal.",
+          "reviewed": "2026-12-10",
+          "coding": "Interpretación editorial provisional",
+          "sourceNote": "Programa oficial de Junts per Catalunya para el 29N (PDF en catalán en tualcentre.cat, web de campaña cuyo aviso legal identifica a Junts como titular; la lectura y la paráfrasis son nuestras)."
         },
         "12": {
           "value": 5,
-          "source": "https://img.beteve.cat/wp-content/uploads/2023/07/programa-junts-per-catalunya-eleccions-generals-2023.pdf",
-          "locator": "Histórico 2023 · PDF p. 28 · Catalunya i la Unió Europea",
-          "reason": "Defiende una Europa federal con mayor integración democrática.",
-          "historical": true,
-          "sourceYear": 2023,
-          "sourceNote": "ANTECEDENTE DE 2023: se utiliza provisionalmente en el cálculo; no acredita un compromiso de 2026. Se sustituirá por evidencia actual cuando esté disponible. Programa de generales de 2023 de Junts, Demòcrates y Més Esquerres; se usa como antecedente de la candidatura encabezada por Junts, sin atribuirlo a otras formaciones. Copia documental alojada por Betevé.",
-          "reviewed": "2026-11-14",
-          "coding": "Interpretación editorial provisional de un programa histórico"
+          "source": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+          "locator": "PDF p. 26; Política internacional (p. 27, medida 2.4)",
+          "reason": "Apoyo explícito a una mayor integración política. Defiende una Unión Europea más integrada, reforzar el Parlamento Europeo y ampliar la mayoría cualificada.",
+          "reviewed": "2026-12-10",
+          "coding": "Interpretación editorial provisional",
+          "sourceNote": "Programa oficial de Junts per Catalunya para el 29N (PDF en catalán en tualcentre.cat, web de campaña cuyo aviso legal identifica a Junts como titular; la lectura y la paráfrasis son nuestras)."
         },
         "13": {
           "value": 4,
-          "source": "https://img.beteve.cat/wp-content/uploads/2023/07/programa-junts-per-catalunya-eleccions-generals-2023.pdf",
-          "locator": "Inferencia editorial (sin texto del partido sobre este tema)",
-          "reason": "Su portavoz acepta aumentar el gasto europeo en defensa si la inversión se queda en Europa y Cataluña y pasa por el Congreso, y su grupo se abstuvo en marzo de 2025 ante la moción del PP para subirlo.",
-          "inferred": true,
-          "sourceNote": "INFERENCIA EDITORIAL: el partido no trata este tema en sus textos programáticos; se deduce de lo siguiente: su portavoz acepta aumentar el gasto europeo en defensa si la inversión se queda en Europa y Cataluña y pasa por el Congreso, y su grupo se abstuvo en marzo de 2025 ante la moción del PP para subirlo. Uso provisional, confianza baja: no es una declaración suya sobre esta medida.",
-          "reviewed": "2026-11-16",
-          "coding": "Inferencia editorial",
-          "basisLinks": [
-            {
-              "url": "https://www.elnacional.cat/es/politica/junts-insta-sanchez-invertir-industria-catalana-posible-aumento-gasto-defensa_1379966_102.html",
-              "label": "El Nacional, 13/03/2025"
-            },
-            {
-              "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20250326200437/congreso-respalda-mocion-pp-subir-gasto-defensa-abstencion-pnv-junts",
-              "label": "Votación de la moción del PP, 26/03/2025"
-            }
-          ]
+          "source": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+          "locator": "PDF p. 28; medida 3.2 (p. 24, medida 5.4)",
+          "reason": "Favorable a reforzar capacidades de defensa europeas. Defensa europea más integrada, con capacidades y financiación; retorno industrial para Cataluña de la inversión en defensa.",
+          "reviewed": "2026-12-10",
+          "coding": "Interpretación editorial provisional",
+          "sourceNote": "Programa oficial de Junts per Catalunya para el 29N (PDF en catalán en tualcentre.cat, web de campaña cuyo aviso legal identifica a Junts como titular; la lectura y la paráfrasis son nuestras).",
+          "scoreable": false,
+          "reviewNote": "Pide capacidades y financiación para la defensa europea, pero no propone literalmente aumentar el gasto público en defensa."
         },
         "14": {
           "value": 3,
@@ -4108,15 +4067,13 @@
           "coding": "Inferencia editorial"
         },
         "18": {
-          "value": 4,
-          "source": "https://img.beteve.cat/wp-content/uploads/2023/07/programa-junts-per-catalunya-eleccions-generals-2023.pdf",
-          "locator": "Histórico 2023 · PDF p. 84; apartado 6 Defensa de la micro, petita i mitjana empresa, trámites y declaración responsable",
-          "reason": "Rebaja dirigida a pymes y autónomos (declaración responsable).",
-          "historical": true,
-          "sourceYear": 2023,
-          "sourceNote": "ANTECEDENTE DE 2023: se utiliza provisionalmente en el cálculo; no acredita un compromiso de 2026. Se sustituirá por evidencia actual cuando esté disponible. Programa de generales de 2023 de Junts, Demòcrates y Més Esquerres; se usa como antecedente de la candidatura encabezada por Junts, sin atribuirlo a otras formaciones. Copia documental alojada por Betevé.",
-          "reviewed": "2026-11-16",
-          "coding": "Interpretación editorial provisional de un programa histórico"
+          "value": 5,
+          "source": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+          "locator": "PDF pp. 29–30; objetivo 1, medidas 1.1–1.4 (p. 69, medida 3.10)",
+          "reason": "Apoyo explícito a reducir las obligaciones administrativas. Simplificación administrativa radical: principio de «una sola vez», silencio positivo, declaración responsable y menos trámites para autónomos y pymes.",
+          "reviewed": "2026-12-10",
+          "coding": "Interpretación editorial provisional",
+          "sourceNote": "Programa oficial de Junts per Catalunya para el 29N (PDF en catalán en tualcentre.cat, web de campaña cuyo aviso legal identifica a Junts como titular; la lectura y la paráfrasis son nuestras)."
         }
       },
       "exclude": []

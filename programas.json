@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "checked": "2026-11-18",
+  "checked": "2026-12-10",
   "statusLabels": {
     "oficial": "Programa oficial localizado",
     "resumen": "Solo resumen en la web oficial",
@@ -500,14 +500,15 @@
       "names": [
         "JUNTS PER CATALUNYA (JxCat)"
       ],
-      "website": "https://junts.cat/",
+      "website": "https://www.tualcentre.cat/",
       "program": {
-        "status": "secundaria",
-        "url": "https://www.europapress.es/catalunya/noticia-nogueras-junts-abre-hablar-psoe-29n-si-catalunya-centro-20261106111810.html",
-        "title": "Europa Press · 06/11/2026 · condiciones de negociación",
-        "official": false,
-        "checked": "2026-11-14",
-        "note": "Seis posiciones documentadas: una declaración de 2026 y cinco antecedentes de generales de 2023 (candidatura Junts–Demòcrates–Més Esquerres, copia en Betevé). Los antecedentes participan provisionalmente en el cálculo y no acreditan compromisos actuales. Año, convocatoria y fuente se indican por posición."
+        "status": "oficial",
+        "url": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+        "title": "Programa 29N · Junts per Catalunya (PDF, catalán)",
+        "official": true,
+        "checked": "2026-12-10",
+        "checkedAt": "2026-12-10T12:00:00Z",
+        "note": "Programa oficial del 29N en tualcentre.cat (web de campaña de Junts), leído completo. 10 posiciones salen de este documento; 4 temas en revisión (fuera del cálculo) y 4 sin texto en el programa conservan una inferencia editorial. Ya no se usan antecedentes ni prensa."
       },
       "dataId": "junts"
     },
